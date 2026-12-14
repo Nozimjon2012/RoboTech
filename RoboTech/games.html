@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RoboTech – Test Robots</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/games.css">
+    <script src="js/script.js" defer></script>
+    <script src="js/games.js" defer></script>
+</head>
+<body>
+    <div id="progress"></div>
+    <div class="container">
+
+        <header class="hero">
+            <h1>Test the Robots</h1>
+            <h2>Try two robot tests and check your skills</h2>
+        </header>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="robots.html">Robots</a>
+            <a href="games.html">Test Robots</a>
+            <a href="https://robotsguide.com">Learn More</a>
+            <a href="https://en.wikipedia.org/wiki/Robot">About Robots</a>
+        </nav>
+
+        <section class="test-card reveal">
+            <h2>Test 1: Controller Test (Level <span id="level">1</span>)</h2>
+            <p>Program the robot with arrow commands so it reaches the battery. Avoid the walls!</p>
+            <div id="grid" class="grid"></div>
+            <div id="queue" class="queue"></div>
+            <div class="controls">
+                <button class="t-btn" data-cmd="up">⬆️</button>
+                <button class="t-btn" data-cmd="down">⬇️</button>
+                <button class="t-btn" data-cmd="left">⬅️</button>
+                <button class="t-btn" data-cmd="right">➡️</button>
+                <button class="t-btn alt" id="undo">Undo</button>
+                <button class="t-btn alt" id="clear">Clear</button>
+                <button class="t-btn" id="run">▶ Run</button>
+                <button class="t-btn" id="next" hidden>Next level ➜</button>
+            </div>
+            <div id="status1" class="status"></div>
+        </section>
+
+        <section class="test-card reveal">
+            <h2>Test 2: Parts Sorting</h2>
+            <p>Which robot component group does this part belong to?</p>
+            <div class="bar"><i id="bar"></i></div>
+            <div id="part" class="part"></div>
+            <div class="controls">
+                <button class="t-btn" data-cat="Sensors">Sensors</button>
+                <button class="t-btn" data-cat="Motors">Motors</button>
+                <button class="t-btn" data-cat="Controllers">Controllers</button>
+                <button class="t-btn alt" id="again" hidden>Play again</button>
+            </div>
+            <div id="status2" class="status"></div>
+            <div id="score" class="score"></div>
+        </section>
+
+        <a class="btn reveal" href="index.html">← Back to Home</a>
+    </div>
+</body>
+</html>
